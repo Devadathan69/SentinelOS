@@ -51,3 +51,12 @@ class SentinelOSClient:
         })
         response.raise_for_status()
         return response.json()
+
+    def analyze_drone_feed(self, drone_id: str, video_url: str) -> Dict[str, Any]:
+        """Omni Flash: Analyze a drone video stream for crisis events."""
+        response = self.client.post("/api/analyze-video-stream", json={
+            "drone_id": drone_id,
+            "video_url": video_url
+        })
+        response.raise_for_status()
+        return response.json()

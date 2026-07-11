@@ -62,6 +62,16 @@ class SentinelOSClient {
       })
     });
   }
+
+  async analyzeDroneFeed(droneId, videoUrl) {
+    return this._fetch('/api/analyze-video-stream', {
+      method: 'POST',
+      body: JSON.stringify({
+        drone_id: droneId,
+        video_url: videoUrl
+      })
+    });
+  }
 }
 
 module.exports = SentinelOSClient;

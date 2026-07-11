@@ -1,6 +1,6 @@
 {
-  "name": "neighbor-aid-sdk",
-  "version": "2.0.0",
+  "name": "sentinelos-sdk",
+  "version": "1.0.0",
   "description": "JS SDK for SentinelOS Crisis Response System",
   "main": "src/index.js",
   "scripts": {
